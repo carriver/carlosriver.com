@@ -7,7 +7,6 @@ const Header = ({ data = {} }) => {
     occupation = '',
     description1 = '',
     description2 = '',
-    address: { city = '' } = {},
     social = [],
   } = data;
 
@@ -52,7 +51,7 @@ const Header = ({ data = {} }) => {
           </h1>
           <h3>
             <span>
-              I&#39;m a {occupation} based in {city}.
+              I&#39;m a {occupation}.
               <br />
               <br />
               {description1}
